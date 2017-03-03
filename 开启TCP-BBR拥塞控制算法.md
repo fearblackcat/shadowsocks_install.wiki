@@ -5,4 +5,4 @@ Linux kernel 4.9 已支持 tcp_bbr 下面简单讲述如何开启
 
 ##Debian 8 / Ubuntu 14
 
-* 下载最新内核,最新内核查看这里
+* 下载最新内核,最新内核查看[这里](http://kernel.ubuntu.com/~kernel-ppa/mainline/)
